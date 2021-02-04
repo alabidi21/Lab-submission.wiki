@@ -25,11 +25,11 @@
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP2/Documentation/2021-02-01%20(19).png)
 
 **# 3. ICP description:**
-* The first task was performed Part-of-speech (POS) tagger using the NLtk package which tagged word type such as Noun, Verb, Adj. in whole text in our assignment.
-* The second task was Named entity recognizer (NER) by using NLtK package. This gave the entity a category in our text such as person, organization, location. 
-* The third task was Co-reference resolution by using spaCy and neuralcoref packages. In this task we identify the words that refer to the same entity.
+* The first task was performing Part-of-speech (POS) tagger using the NLtk package. After we performed the tokenization technique and transform the textual string into tokens, I run the codes needed to perform POS to identify the words know to the system and determine their categories and canonical forms and tagging  word type such as Noun, Verb, Adj. for the text in our assignment.
+* The second task was performing Named entity recognizer (NER) by using NLtK package. This technique identify names of people, places, dates, numbers, and organizations which can then be mapped to canonical or standardized forms.  
+* The third task was Co-reference resolution by using spaCy and neuralcoref packages. In this task we recognized two mentions in two different textual locations refer to same entity. 
 * The fourth task was Lemmatization by using spaCy package. In this task we reduced the words in text to their dictionary form.
-* The fifth task was Parsing by using spaCy package. In this task we parsed the text by noun chunks and then navigating of parsing tree. 
+* The fifth task was Parsing by using spaCy package. In this task we  performed syntactic parsing to determine the structure of the sentence. Parsing the text by noun chunks to determine non-recursive phrases and then navigating of parsing tree. 
 
 **# 4. Challenges**
 
