@@ -6,7 +6,7 @@ A. the triplet extraction which is one of the technique used to extract informat
 
 B. I used nltk/ WordNet to find the lexical relations such as hyponym, hypernym, meronym, holonym and entailment
 
-**# 2. Objectives **
+**# 2. Objectives** 
 
 a. Learn the techniques used in the information extraction process from text data using Python libraries (Note: Not CoreNLP).
 
@@ -19,6 +19,22 @@ a. This screenshot shows steps to import spaCy package and write the codes need 
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP3/Documentation/2021-02-08.png)
 
 b. This screenshot shows codes needed to print the triplet which include subject, verb, and attribute or object ( SVO).
-Also, it shows the first steps to import and download nlkt package and importing WordNet from nltk corpus which will be used later to find the lexical relations.
+Also, it shows the first steps to import and download nltk package and importing WordNet from nltk corpus which will be used later to find the lexical relations.
 
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP3/Documentation/2021-02-08%20(1).png)
+
+c. This screenshot shows codes used to import WordNet from nltk corpus and then finding the synonyms hyponyms of car. 
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP3/Documentation/2021-02-08%20(2).png)
+
+d. This screenshot shows codes used to find the hypernyms of car. Also, codes used to find synonyms and holonyms of bread. 
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP3/Documentation/2021-02-08%20(3).png)
+
+e. This screenshot shows codes used to find meronyms of sandwich and synonyms of walk.
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP3/Documentation/2021-02-08%20(4).png)
+
+f. This screenshot shows codes used to find entailments of walk.
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP3/Documentation/2021-02-08%20(5).png)
