@@ -39,7 +39,8 @@ f. This screenshot shows codes used to find entailments of walk.
 
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP3/Documentation/2021-02-08%20(5).png)
 
-**# 4. Conclusion **
+**#  4. Conclusion **
+
 a. I learned how to extract triplet using spaCy package and write and adjust codes that finish this task. Also, I learned different terminology used in NLP and information extraction and write different codes that used to find the different lexical relations.
 
 b. The difficult part of this task was the adjustments of codes that were used to extract triplet. Limited resources on triplet extractions made the task challenge for me. 
