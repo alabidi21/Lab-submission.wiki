@@ -8,7 +8,20 @@ a. Learn the basic structure of Spark and Pyspark software and the initial steps
 b. Learn the different operations that can be performed on RDD.
 c. Learn to write codes need to perform these operations.
 
-**# 3. Design/ implementation **
+**# 3. Design/ implementation** 
 
-a. In this screenshot shows different steps of setting up Pyspark in the Google Colab which were explained in the class.
+a. This screenshot shows different steps of setting up Pyspark in the Google Colab which were explained in the class.
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP4/Documentation/2021-02-15.png)
+
+b. This screenshot shows the step of download the csv data file on Google colab. which was done in class.
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP4/Documentation/2021-02-15%20(1).png)
+
+c. This screenshot shows the first 20 rows of the data.
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP4/Documentation/2021-02-15%20(2).png)
+
+d. This screenshot shows the 
+
 
