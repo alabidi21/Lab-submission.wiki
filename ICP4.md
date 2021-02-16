@@ -48,8 +48,11 @@ i. This screenshot shows the distinct function which used to return new DataFram
 
 
 **# 4. Video link**
+
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c7cb18ea-9573-4389-a465-acd1003c3913
 
 **# 5. Conclusion **
+
 a. I learned the basic structure of the Spark and Pyspark and the details of RDD and how they work. Also, learned the different operations that can performed on RDD and how to write the programs to finish these initial steps.
+
 b. The main challenge was learning the basic structure and working process of RDD and setting steps on Google Colab and my local machine in Anacondo navigator.
