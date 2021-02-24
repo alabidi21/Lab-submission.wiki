@@ -51,6 +51,7 @@ h. These screenshots shows the using Word2Vec to calculate the cosine similarity
 
 **# 4.Video link **
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=42695578-071c-41f4-a1b6-acd9004b1db0
 
 **# 5. Conclusion **
 This ICP leaned me different skills in programming and the basic initial steps of data mining using Pyspark. Additionally, the calculation of TF and IDF and its importance in text data mining.
