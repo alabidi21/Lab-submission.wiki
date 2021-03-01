@@ -6,7 +6,9 @@ a. The structure of LDA model and role of every paramater in the model.
 b. Using gensim package to creat the LDA model.
 C. Checking the model good fintness.
 
-3. Write down the coherence scores, the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).
+**# 3. Write down the coherence scores, the 3 hyperparameters and their values, and compare them with each other and with the base line source code values (coherence score = 0.423).**
+
+With minimally change the values of these 3 parameters (chunksize, alpha, eta) we can see how the coherence score changed from the base line score(0.423) in addition to change in pyLDAvis’s output and the bubbles became overlapping which gives us idea the fitness of the model.
 
 Run	 Chunksize 	 Alpha 	  eta	  Coherence Score
 
@@ -40,5 +42,16 @@ Run	 Chunksize 	 Alpha 	  eta	  Coherence Score
 
 15	1500	        0.15	0.55	0.47772
 
+**# 4)Justify your selection of 3 hyperparameters and their respective values in each of these runs.**
 
+I selected the 3 hyperparameters that effecting the model most:
 
+a. Chunksize which is the number of documents to be used in each training chunk. Increasing chunksize found to speed up training and influence the quality of the model.
+
+b. alpha which is the parameter that controls the prior distribution over topic weights in each document. I suspect with low alpha the weight in the topic distribution will goes to a single topic and with high alpha the weight will evenly distributed across the topics.
+
+C. eta which is the parameter that control the prior distribution over word weights in each topic. I suspect to see topics will composed of fewer words.
+
+**# In your opinion, for each of these 3 hyperparameters what is the best value and why ? **
+
+In my opinion LDA model with first run that have the lowest chunksize, alpha, and eta values is the best model because the coherence score was 0.46974 which looks better than the baseline score and there was minimal overlapping among topic in pyLDAvis’s output
