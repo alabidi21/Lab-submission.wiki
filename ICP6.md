@@ -60,5 +60,19 @@ In my opinion LDA model with first run that have the lowest chunksize, alpha, an
 
 In every run I changed the value of 3 parameters in the model then checked for the coherence score and create the pyLDAvis and then comparing all the results with the baseline coherence score value
 
-a. This screenshot shows the codes for model and the values of the 3 parameters and pyLDAvis of the first run
+a. This is screenshot shows the codes for model and the values of the 3 parameters and pyLDAvis of the first run
 
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP6/Documentation/2021-02-28%20(1).png)
+
+b. This is screenshot shows the codes to find the coherence score for the first run. This model adjustment improve the coherence score compared with the baseline score.
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP6/Documentation/2021-02-28%20(2).png)
+
+c. This is the screenshot that shows pyLDAvis visualization of the model in the first run. It shows the most of the bubles are not overlaped except among topic 3 and 5 and this means the model fitness is good. 
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP6/Documentation/2021-02-28%20(3).png)
+
+**# 7. Video link **
+
+**# 8. Conclusion **
+In this ICP, I run the model different times and changed values of 3 parameters to see how the model perform. It seems with small value of chunksize, alpha and eta the model perform better than the model which was build in during the class. 
