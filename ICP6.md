@@ -42,7 +42,7 @@ Run	 Chunksize 	 Alpha 	  eta	  Coherence Score
 
 15	1500	        0.15	0.55	0.47772
 
-**# 4)Justify your selection of 3 hyperparameters and their respective values in each of these runs.**
+**#4.Justify your selection of 3 hyperparameters and their respective values in each of these runs.**
 
 I selected the 3 hyperparameters that effecting the model most:
 
@@ -52,6 +52,13 @@ b. alpha which is the parameter that controls the prior distribution over topic 
 
 C. eta which is the parameter that control the prior distribution over word weights in each topic. I suspect to see topics will composed of fewer words.
 
-**# In your opinion, for each of these 3 hyperparameters what is the best value and why ? **
+**# 5. In your opinion, for each of these 3 hyperparameters what is the best value and why ? **
 
 In my opinion LDA model with first run that have the lowest chunksize, alpha, and eta values is the best model because the coherence score was 0.46974 which looks better than the baseline score and there was minimal overlapping among topic in pyLDAvis’s output
+
+**# 6. implementation**
+
+In every run I changed the value of 3 parameters in the model then checked for the coherence score and create the pyLDAvis and then comparing all the results with the baseline coherence score value
+
+a. This screenshot shows the codes for model and the values of the 3 parameters and pyLDAvis of the first run
+
