@@ -39,5 +39,7 @@ d. This screenshot shows SPARQL query for hasGender Female.
 
 **# 5. Video link**
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c729d16b-5f56-412e-b297-ace600168451
+
 **# 6. Conclusion**
 I learned the basic knowledge of OWL ontology and understand the syntax. Also, I learned how to navigate the Protege app and build basic OWL ontology model. I struggled to understand the definition of RDF and URIs and figure out the xml syntax. 
