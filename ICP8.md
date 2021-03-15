@@ -34,6 +34,9 @@ f. This screenshot shows the visualization of the third ontology project.
 
 **# 4. Video link **
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=241fb12e-f8b0-4520-b7c8-acec0135f83f
+
 **# 5. Conclusion **
+
 I learned the basic structure of RDF format and how to analyze the structure of syntax and addition to the second visit to ICP3 to review how I can use the Stanford CoreNLP package to find the triples. I became more confident using Protege app to build the ontology project.
 I still have problem in analyzing the error when I check my project using reasoner and how fix that error. 
