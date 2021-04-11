@@ -8,3 +8,5 @@ The main goal of this ICP is was to know how to conduct sentiment analysis start
  
 # **3.Implementation (include screenshots with explanations)**
 a. This screenshot show the result of the test accuracy after I split the dataset using 80/20 ratio. The test accuracy increased to 93.8% compared 92.4% for 70/30 ratio which used in the class. 
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP10/Documentation/2021-04-09%20(2).png)
