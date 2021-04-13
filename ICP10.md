@@ -58,5 +58,7 @@ i. This screenshot shows changing the batch size and the decreasing the test acc
 
 **# 5. Video link **
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=8f21af94-4869-4e00-a2ee-ad09000b0358
+
 **# 6. Conclusion**
 I learned how to prepare dataset to conduct sentiment analysis and build deep learning model. Also, I learned how to adjust the parameter of the model to get the best test accuracy. I get confused with some mathematical concept in the hyperparameter of the deep learning model. 
