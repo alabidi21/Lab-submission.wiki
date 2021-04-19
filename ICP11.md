@@ -47,6 +47,7 @@ I notice the model improved by adding more layers. On the other hand the model b
 
 **# 4. Video link **
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1330cf94-8a83-4b36-b6de-ad0f017f6bd1
 
 **# 5. Conclusion **
 
