@@ -26,3 +26,27 @@ c. This screenshot shows the data frame  which include only close column and plo
 d. This screenshot shows the steps for data preprocessing start with scaling of the dataset then split the data to train and test sets.
 
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(3).png)
+
+e. This screenshot shows how I convert the array to data matrix
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(4).png)
+
+f. This screenshot shows reshaping the dataset and importing some package needed to build the LSTM model. After that start training the model. 
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(5).png)
+
+g. This screenshot shows the steps to predict using the train and test dataset.
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(6).png)
+
+h. these screenshots shows the steps to perform the plot which shows the predictions using the train and test data compared to the real data. 
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(7).png)
+
+![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(8).png)
+
+**# 4. Video link **
+
+
+**# 5. Conclusion **
+I learned the basic concept of RNN and LSTM model and how to prepare the dataset and build the model. However, I still have some challenge with steps of data preprocessing and I got confused when I tried to add the date to analysis. 
