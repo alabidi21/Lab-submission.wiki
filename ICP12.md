@@ -51,6 +51,8 @@ This plot shows the model was well trained and the prediction was good. We can s
 
 **# 4. Video link **
 
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e7392c48-29bb-429c-8911-ad16017bd68c
+
 
 **# 5. Conclusion **
 I learned the basic concept of RNN and LSTM model and how to prepare the dataset and build the model. However, I still have some challenge with steps of data preprocessing and I got confused when I tried to add the date to analysis. 
