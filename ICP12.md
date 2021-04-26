@@ -32,14 +32,18 @@ e. This screenshot shows how I convert the array to data matrix
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(4).png)
 
 f. This screenshot shows reshaping the dataset and importing some package needed to build the LSTM model. After that start training the model. 
+The val. loss drop with every run which means the model training is good.
 
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(5).png)
 
 g. This screenshot shows the steps to predict using the train and test dataset.
+Also, it show our measurement of RMSE which was 79 and for test data was 104 which means the model perform well. 
 
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(6).png)
 
 h. these screenshots shows the steps to perform the plot which shows the predictions using the train and test data compared to the real data. 
+
+This plot shows the model was well trained and the prediction was good. We can see the green color which is test data predicted for the actual blue data trend and they are almost have the same trend. 
 
 ![](https://github.com/alabidi21/Lab-submission/blob/main/ICP12/Documentation/2021-04-26%20(7).png)
 
